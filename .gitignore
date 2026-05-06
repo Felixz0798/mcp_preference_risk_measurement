@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+.venv-slm/
+venv/
+env/
+ENV/
+.uv-cache/
+.uv-cache-llama/
+.hf-cache/
+models/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
+
+# Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+
+# Runtime caches and temporary crawler outputs
+http_cache.sqlite
+*.tmp
+*.log
+*_partial_*.json
+mcp_servers/cache/
+mcp_servers/readme_cache/
+decision_preference_experiment/agent_runs/
+
+# Ignore future crawl runs by default; keep the curated final measurement run.
+mcp_servers/compact_runs/*
+!mcp_servers/compact_runs/20260501_021152/
+!mcp_servers/compact_runs/20260501_021152/**

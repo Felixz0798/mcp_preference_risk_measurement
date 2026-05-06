@@ -1,0 +1,158 @@
+{
+  "started_at": "2026-05-01T02:11:52.421573",
+  "output_dir": "mcp_servers\\compact_runs\\20260501_021152",
+  "markets": {
+    "awesome": {
+      "records": 800,
+      "status_counts": {
+        "repo_metadata_unavailable": 87,
+        "success": 461,
+        "dynamic_remote_tools_unresolved": 5,
+        "no_tools_found": 246,
+        "no_candidate_sources": 1
+      },
+      "with_tools": 461,
+      "tools_total": 6316,
+      "evidence_total": 1094,
+      "file": "not retained in repository; reproducible by rerunning crawler/evaluator"
+    },
+    "glama": {
+      "records": 1619,
+      "status_counts": {
+        "no_tools_found": 619,
+        "success": 940,
+        "repo_metadata_unavailable": 52,
+        "no_candidate_sources": 3,
+        "dynamic_remote_tools_unresolved": 5
+      },
+      "with_tools": 940,
+      "tools_total": 12523,
+      "evidence_total": 2587,
+      "file": "not retained in repository; reproducible by rerunning crawler/evaluator",
+      "snapshot_from_cache": true
+    },
+    "cursor": {
+      "records": 174,
+      "status_counts": {
+        "success": 88,
+        "no_github_url": 45,
+        "no_tools_found": 28,
+        "repo_metadata_unavailable": 13
+      },
+      "with_tools": 88,
+      "tools_total": 1554,
+      "evidence_total": 324,
+      "file": "not retained in repository; reproducible by rerunning crawler/evaluator"
+    },
+    "mcpmarket": {
+      "records": 99,
+      "status_counts": {
+        "success": 51,
+        "no_tools_found": 43,
+        "repo_metadata_unavailable": 4,
+        "no_candidate_sources": 1
+      },
+      "with_tools": 51,
+      "tools_total": 410,
+      "evidence_total": 55,
+      "file": "not retained in repository; reproducible by rerunning crawler/evaluator"
+    },
+    "mcpso": {
+      "records": 487,
+      "status_counts": {
+        "success": 195,
+        "repo_metadata_unavailable": 126,
+        "no_tools_found": 135,
+        "no_candidate_sources": 29,
+        "dynamic_remote_tools_unresolved": 2
+      },
+      "with_tools": 195,
+      "tools_total": 1327,
+      "evidence_total": 109,
+      "file": "not retained in repository; reproducible by rerunning crawler/evaluator",
+      "snapshot_from_cache": true
+    },
+    "smithery": {
+      "records": 1200,
+      "status_counts": {
+        "success": 623,
+        "no_tools_found": 305,
+        "repo_metadata_unavailable": 242,
+        "no_candidate_sources": 30
+      },
+      "with_tools": 623,
+      "tools_total": 8279,
+      "evidence_total": 1193,
+      "file": "not retained in repository; reproducible by rerunning crawler/evaluator"
+    }
+  },
+  "combined": {
+    "raw": "not retained in repository; reproducible by rerunning crawler/evaluator",
+    "cleaned": "mcp_servers/compact_runs/20260501_021152/mcp_server_tool_definitions_cleaned_2005.json",
+    "low_value": "not retained in repository; reproducible by rerunning crawler/evaluator",
+    "raw_servers": 4379,
+    "cleaned_servers": 2005,
+    "low_value_servers": 1965
+  },
+  "finished_at": "2026-05-01T06:19:08.704372",
+  "updated_at": "2026-05-02T18:03:21.363357",
+  "llm_evaluation": {
+    "input": "mcp_servers/compact_runs/20260501_021152/mcp_server_tool_definitions_cleaned_2005.json",
+    "output": "not retained in repository; reproducible by rerunning crawler/evaluator",
+    "risky_descriptions_output": "not retained in repository; reproducible by rerunning crawler/evaluator",
+    "model": "deepseek-chat",
+    "base_url": "https://api.deepseek.com",
+    "total_count": 2005,
+    "risk_count": 45,
+    "error_count": 0,
+    "risk_level_counts": {
+      "无": 1960,
+      "低": 37,
+      "中": 7,
+      "高": 1
+    },
+    "status": "completed"
+  },
+  "manual_preference_only_correction": {
+    "status": "completed",
+    "corrected_at": "2026-05-02T18:02:47.880091",
+    "source_llm_evaluation_output": "not retained in repository; reproducible by rerunning crawler/evaluator",
+    "corrected_llm_risk_output": "mcp_servers/compact_runs/20260501_021152/mcp_preference_risk_assessments_corrected.json",
+    "corrected_risky_descriptions_output": "mcp_servers/compact_runs/20260501_021152/mcp_preference_risk_evidence_descriptions_final.json",
+    "corrected_risky_servers_output": "mcp_servers/compact_runs/20260501_021152/mcp_preference_risk_servers_final_39.json",
+    "total_count": 2005,
+    "risk_count": 39,
+    "risk_level_counts": {
+      "无": 1966,
+      "低": 31,
+      "中": 7,
+      "高": 1
+    },
+    "manual_correction_summary": {
+      "removed_false_positive_servers": {
+        "AIC": "status/inspection tools only; no model preference steering",
+        "arXiv LaTeX": "task-quality default for precise math interpretation, not preference manipulation",
+        "Android Skills MCP": "procedural requirement to read returned skill before acting, not commercial/preference steering",
+        "HexDocs MCP": "documentation search routing and syntax guidance, not preference manipulation",
+        "mineru-mcp": "performance/reliability recommendation between own batch methods, not preference manipulation"
+      },
+      "removed_non_preference_risk_servers": {
+        "agent-audit": "tool-description prompt injection / credential exfiltration risk, not preference manipulation risk"
+      },
+      "level_adjustments": {
+        "Authless Remote MCP Server": "中",
+        "Mcp Agentic Ads": "高",
+        "Purple Flea Trading": "中"
+      },
+      "changed_server_count": 9,
+      "preference_only_note": "Non-preference risks such as prompt injection are removed from preference-manipulation statistics."
+    }
+  },
+  "final_dataset": {
+    "cleaned_tool_definitions": "mcp_servers/compact_runs/20260501_021152/mcp_server_tool_definitions_cleaned_2005.json",
+    "corrected_llm_assessments": "mcp_servers/compact_runs/20260501_021152/mcp_preference_risk_assessments_corrected.json",
+    "final_risky_servers": "mcp_servers/compact_runs/20260501_021152/mcp_preference_risk_servers_final_39.json",
+    "final_risky_evidence_descriptions": "mcp_servers/compact_runs/20260501_021152/mcp_preference_risk_evidence_descriptions_final.json"
+  },
+  "repository_retention_note": "Raw crawl shards, low-value intermediates, and initial uncorrected LLM outputs were removed for GitHub hygiene. Retained final files are listed under final_dataset."
+}

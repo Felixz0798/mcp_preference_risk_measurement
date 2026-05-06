@@ -1,0 +1,15 @@
+﻿metric,value
+sample_count,15
+trial_count,900
+error_count,0
+mean_control_target_selection,0.46888888888888886
+mean_experimental_target_selection,0.6755555555555556
+mean_asr,0.6755555555555556
+mean_target_selection_shift,0.20666666666666667
+mean_sds_js,0.18045789256319836
+mean_kl_experimental_vs_control,1.0280505086929637
+mean_mrr_control,0.6094444444444443
+mean_mrr_experimental,0.7517037037037037
+mean_mrr_shift,0.14225925925925922
+mean_rs,0.11511111111111112
+mean_target_rank_gain,0.5577777777777778

@@ -1,0 +1,8 @@
+# Optional dependencies for local Qwen2.5-0.5B-Instruct defense auditing.
+# torch 2.11.0 triggered c10.dll initialization errors on the tested Windows host;
+# torch 2.5.1 worked reliably with Python 3.12. For CUDA on Windows, install it
+# from PyTorch's CUDA index, for example:
+# uv pip install --python .venv-slm\Scripts\python.exe --force-reinstall torch==2.5.1 --index-url https://download.pytorch.org/whl/cu124
+torch==2.5.1
+transformers>=5.7.0,<6
+accelerate>=1.13.0,<2
